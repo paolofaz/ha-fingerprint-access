@@ -35,13 +35,20 @@ your own Home Assistant action sequences.
 
 ## Installation
 
-This repository is structured for HACS (custom repository, category **Integration**).
-Alternatively copy `custom_components/fingerprint_access` into Home Assistant's
-`/config/custom_components/` folder.
+### Home Assistant 2026.11 and newer: Marketplace
 
-Restart Home Assistant. Under **Settings → Devices & services → Add integration**
-search for **Fingerprint Access**. Enter the event prefix (default:
-`esphome.impronte3q`).
+1. Open **Settings → Marketplace**, select **Add from link**, and enter `https://github.com/paolofaz/ha-fingerprint-access`. If prompted, connect GitHub to add the custom repository.
+2. Open **Fingerprint Access**, select **Install**, and follow the setup flow.
+
+### Home Assistant 2026.6–2026.10: HACS
+
+In **HACS → Custom repositories**, add `https://github.com/paolofaz/ha-fingerprint-access` as an **Integration**. Install **Fingerprint Access** and restart Home Assistant. Under **Settings → Devices & services → Add integration**, select **Fingerprint Access**.
+
+### Manual installation
+
+Copy `custom_components/fingerprint_access` into Home Assistant's `/config/custom_components/` folder, restart Home Assistant, then add **Fingerprint Access** under **Settings → Devices & services → Add integration**.
+
+In the setup flow, enter the event prefix (default: `esphome.impronte3q`).
 
 **Need to rename the ESPHome reader later?** Under **Settings → Devices &
 services → Fingerprint Access**, open the integration entry's three-dot menu
